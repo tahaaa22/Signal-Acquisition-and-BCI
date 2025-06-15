@@ -90,10 +90,3 @@ signal_classfication.ipynb          # Signal classification notebook
 - `eeg_eye_state_classifier.ipynb`: Jupyter notebook for EEG eye state classification.
 - `signal_classfication.ipynb`: Jupyter notebook for signal classification.
 
-## License
-
-This project is licensed under the MIT License.
-
----
-
-*Generated
