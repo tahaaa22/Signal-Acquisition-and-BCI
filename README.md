@@ -85,8 +85,17 @@ signal_classfication.ipynb          # Signal classification notebook
 - The app reads `autogluon_results.xlsx` and displays the results in a table.
 - Modify or update the Excel file to visualize new results.
 
-## Notebooks
+## Notebooks & Python Analysis
+
+```bash
+pip install -r requirements.txt
+jupyter notebook eeg_eye_state_classifier.ipynb
+```
 
 - `eeg_eye_state_classifier.ipynb`: Jupyter notebook for EEG eye state classification.
-- `signal_classfication.ipynb`: Jupyter notebook for signal classification.
+- `signal_classfication.ipynb`: Signal preprocessing and classification notebook.
+
+## License
+
+Released under the [MIT License](LICENSE).
 
